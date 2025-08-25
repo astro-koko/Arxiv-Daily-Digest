@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+arxiv-daily-digest/data/*.csv
+arxiv-daily-digest/data/*.json
+arxiv-daily-digest/logs/*.log
+*.pid
+.env_my
+.env.local
+.env.production
+arxiv-daily-digest/state.json
+arxiv-daily-digest/*.bak*
+
+# Temporary files
+*.tmp
+*.temp
+test_*.py
+temp_*.py
+
+# Backup files
+*.bak
+*.backup

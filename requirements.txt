@@ -1,0 +1,39 @@
+# Core dependencies for arXiv Daily Digest
+# Based on actual imports from arxiv-daily-digest scripts
+
+# HTTP and web scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# AI and API
+openai>=1.0.0
+pydantic>=2.0.0
+
+# Configuration and environment
+python-dotenv>=1.0.0
+PyYAML>=6.0
+
+# Retry and error handling
+tenacity>=8.0.0
+
+# Date and time utilities
+python-dateutil>=2.8.0
+pytz>=2022.7
+
+# Standard library dependencies (usually included with Python)
+# datetime, os, sys, json, re, time, logging, subprocess, signal, pathlib
+# smtplib, email, mimetypes, ast, unittest.mock (for testing)
+
+# Optional: for better performance
+# These are already included in most Python installations
+# six>=1.16.0
+# urllib3>=1.26.0
+# certifi>=2022.12.7
+# charset-normalizer>=3.0.0
+# idna>=3.4
+# soupsieve>=2.3.0 

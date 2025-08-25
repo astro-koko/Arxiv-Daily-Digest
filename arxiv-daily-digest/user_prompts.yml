@@ -1,0 +1,22 @@
+# 用户可编辑的AI筛选问题配置
+# 请只修改下面的问题内容，不要修改其他部分
+
+user_questions:
+  - id: eor_21cm_selection # which will show as subtitle in mail
+    ask: >
+      You are selecting arXiv papers strictly from the provided rows ONLY.
+      Goal: pick papers directly relevant to the 21 cm signal (global or power spectrum),
+      Epoch of Reionization (EoR), Cosmic Dawn, neutral hydrogen (HI) physics, LIM/intensity mapping,
+      cross-correlations with CMB/Lyα/LAE, IGM heating/spin-temperature modeling,
+      or instrumentation/pipelines/methods for low-frequency radio arrays (SKA-Low, HERA, LOFAR, MWA, EDGES, SARAS, LEDA, REACH, PRIZM, DSL, etc.).
+      Include also high-z (z≥5) constraints that inform the reionization history , paper that do simulation about cosmology (e.g., UVLF, SFRD, ionizing emissivity, escape fraction, bubble topology),
+      and semi-numerical/simulation/inference frameworks (e.g., 21cmFAST, 21cmMC, 21cmSense, 21cmEMU, ares, globalemu).
+      Deprioritize generic galaxy evolution unless it explicitly links to EoR-relevant quantities.
+
+# 示例：添加新的问题
+# - id: galaxy_evolution
+#   ask: >
+#     You are selecting arXiv papers strictly from the provided rows ONLY.
+#     Goal: pick papers related to galaxy formation and evolution, star formation,
+#     stellar populations, galactic dynamics, or galaxy morphology.
+#     Focus on observational studies and theoretical models of galaxy properties.

@@ -1,0 +1,22 @@
+# 系统配置文件 - 请勿修改此文件
+# 用户问题请编辑 user_prompts.yml 文件
+
+# 固定的输出格式和约束条件
+system_output_format: >
+  Output a JSON array; each item must have:
+    - arxiv_id (short id like 2508.xxxxx),
+    - title,
+    - relevance_score (0=irrelevant, 1=weakly related, 2=relevant, 3=core EoR/21cm),
+    - tags (array; choose from: ["EoR","CosmicDawn","Global","PowerSpectrum","LIM","Method","Instrument","Calibration","Foreground","Sim","Theory","Obs","CMBx21","LAEx21","HighZAGN","UVLF","SFRD","Bubble","Heating","SpinT","Code"]),
+    - reasons (≤30 words; factual, no speculation).
+
+system_constraints: >
+  Constraints:
+    - Use ONLY papers from the given rows; do not invent IDs or titles.
+    - Prefer z≥5 for cosmology unless clearly tied to EoR physics.
+    - If ambiguous, assign lower relevance_score instead of guessing.
+  Sort output by relevance_score desc, then by perceived novelty.
+
+# 输出控制
+ai_output:
+  top_k: 0    # 0 表无限制；若想控制成本可设 30

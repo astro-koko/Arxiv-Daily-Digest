@@ -1,0 +1,26 @@
+name: arxivdaily
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  # Core data processing (better installed via conda)
+  - numpy>=1.23.0
+  - pandas>=1.5.0
+  # Web scraping and HTTP
+  - requests>=2.28.0
+  - beautifulsoup4>=4.11.0
+  - lxml>=4.9.0
+  # Date and time utilities
+  - python-dateutil>=2.8.0
+  - pytz>=2022.7
+  # Retry and error handling
+  - tenacity>=8.0.0
+  # YAML processing
+  - pyyaml>=6.0
+  # Additional dependencies via pip (for better compatibility)
+  - pip:
+    - openai>=1.0.0
+    - pydantic>=2.0.0
+    - python-dotenv>=1.0.0 
